@@ -9,9 +9,9 @@ Publiczna, statyczna strona edukacyjna dla uczestników inQUBE Idea Stage. Dzia�
 - W content.json edytuj osobne listy tools, prompts, sources, books, podcasts, checklist i experiment. Każda lista zawiera dane jednej części biblioteki.
 - Narzędzie dodajesz jako obiekt w tools z nazwą, kategorią, opisem, przykładem użycia, adresem i opcjonalnym cennikiem oraz identyfikatorem logo.
 - Źródło dodaj w sources; pola region i type zasilają filtry obszaru i rodzaju danych.
-- Książki i podcasty dodajesz odpowiednio do books i podcasts. Grafiki książek są typograficznymi kartami zastępczymi, dopóki nie ma jasnej zgody na wykorzystanie okładki.
+- Książki i podcasty dodajesz odpowiednio do books i podcasts. Okładki podcastów podawaj w polu `artwork`; gdy grafiki nie ma, strona pokaże kartę typograficzną. Grafiki książek są typograficznymi kartami zastępczymi, dopóki nie ma jasnej zgody na wykorzystanie okładki.
 - index.html określa strukturę, styles.css wygląd i responsywność, a app.js wyszukiwarkę, filtry, kopiowanie, checklistę i aktywny rozdział.
-- Strona używa zewnętrznych fontów Google Fonts oraz ikon marek z Simple Icons. Jeśli ikona marki nie jest dostępna, karta wyświetla inicjały.
+- Strona używa zewnętrznych fontów Google Fonts i ikon Simple Icons. Gdy Simple Icons nie ma znaku marki, strona pobiera ikonę z oficjalnej domeny narzędzia; inicjały pokazuje dopiero wtedy, gdy żadna z ikon się nie załaduje. Obrazy w polu `artwork` są serwowane z katalogu Apple Podcasts.
 
 ## Lokalny podgląd i kontrola
 
