@@ -29,3 +29,7 @@
 .chapter-illustration img{display:block;width:100%;height:auto}
 .chapter-illustration figcaption{padding:7px 4px 0;color:#6b6872;font:10px/1.5 var(--mono)}
 @media(max-width:650px){.chapter-detail table{font-size:11px}.chapter-detail th,.chapter-detail td{padding:10px 9px}.chapter-illustration{margin:18px 0 22px;padding:7px}.chapter-illustration figcaption{font-size:8px}}
+
+/* Na dużych ekranach spis treści jest stale dostępny po prawej stronie rozdziałów. */
+@media(min-width:901px){.contents-layout{grid-template-columns:minmax(0,1fr) minmax(250px,320px)}.chapter-details{grid-column:1;grid-row:1}.contents-aside{grid-column:2;grid-row:1}}
+@media(max-width:900px){.chapter-details{grid-column:1}.contents-aside{grid-column:1}}

@@ -289,9 +289,9 @@ Dla każdego podaj:
 
 Na końcu wskaż eksperyment, od którego powinienem zacząć, i uzasadnij wybór.
 
-### **Szybkie iterowanie – lekcja z The 5**
+### **Szybkie iterowanie produktu**
 
-W książce Tomasza Karwatki „The 5. Pierwsze pięć lat prowadzenia firmy” pojawia się przykład poprawiania oprogramowania w trakcie konferencji, aby kolejne osoby mogły skorzystać z ulepszonego rozwiązania. Nie dopowiadam szczegółów tej historii bez dodatkowego, wiarygodnego źródła. Praktyczna lekcja jest prosta: skracaj czas między informacją zwrotną a kolejnym testem.
+Wyobraź sobie zespół, który podczas konferencji poprawia oprogramowanie między kolejnymi sesjami, tak aby następni uczestnicy mogli skorzystać z ulepszonej wersji. Bez potwierdzonego źródła nie przypisuję tej sytuacji konkretnej historii ani jej nie rozwijam. Praktyczna lekcja jest prosta: skracaj czas między informacją zwrotną a kolejnym testem.
 
 **Informacja zwrotna → Poprawka → Wdrożenie → Kolejny test → Informacja zwrotna**
 
