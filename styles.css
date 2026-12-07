@@ -114,3 +114,8 @@
 .contact-avatar{width:140px;height:184px;border-radius:5px}
 .contact-avatar img{transform:none;object-position:center 22%}
 @media(max-width:650px){.hero-avatar{width:58px;height:58px;border-radius:12px}.contact-profile{grid-template-columns:94px minmax(0,1fr)}.contact-avatar{width:94px;height:126px}}
+
+/* Zapewnij miejsce na pionowy portret w karcie kontaktowej. */
+.contact-profile{grid-template-columns:140px minmax(0,1fr);gap:24px}
+.contact-info{min-width:0}
+@media(max-width:650px){.contact-profile{grid-template-columns:94px minmax(0,1fr);gap:14px}}
