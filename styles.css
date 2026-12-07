@@ -25,11 +25,36 @@
 .chapter-detail tbody tr:nth-child(even){background:#ffffff08}
 .chapter-detail tbody td:first-child{color:#fff;font-weight:750}
 .chapter-detail tbody tr:last-child td{border-bottom:0}
-.chapter-illustration{max-width:1000px;margin:26px 0 30px;padding:12px;background:#f5f3ee;border-radius:4px}
+.chapter-illustration{max-width:1000px;margin:26px 0 30px;padding:12px;background:#14161c;border-radius:4px}
 .chapter-illustration img{display:block;width:100%;height:auto}
-.chapter-illustration figcaption{padding:7px 4px 0;color:#6b6872;font:10px/1.5 var(--mono)}
+.chapter-illustration figcaption{padding:7px 4px 0;color:#c3c0c9;font:10px/1.5 var(--mono)}
 @media(max-width:650px){.chapter-detail table{font-size:11px}.chapter-detail th,.chapter-detail td{padding:10px 9px}.chapter-illustration{margin:18px 0 22px;padding:7px}.chapter-illustration figcaption{font-size:8px}}
 
-/* Na dużych ekranach spis treści jest stale dostępny po prawej stronie rozdziałów. */
-@media(min-width:901px){.contents-layout{grid-template-columns:minmax(0,1fr) minmax(250px,320px)}.chapter-details{grid-column:1;grid-row:1}.contents-aside{grid-column:2;grid-row:1}}
-@media(max-width:900px){.chapter-details{grid-column:1}.contents-aside{grid-column:1}}
+
+/* Podpis, kontakt i podsumowanie eksperymentu. */
+.hero-byline{display:flex;align-items:center;gap:13px;font:inherit;color:#c3c0c9;max-width:500px}.hero-byline>span{padding:0;color:inherit}.hero-byline-copy>span{padding:0;color:inherit}
+.hero-avatar,.contact-avatar{display:block;flex:none;overflow:hidden;border:2px solid var(--lime);border-radius:50%;background:#1b1a20}
+.hero-avatar{width:58px;height:58px}
+.hero-avatar img,.contact-avatar img{width:100%;height:100%;display:block;object-fit:cover;object-position:center top;transform:scale(1.55);transform-origin:center top}
+.hero-byline-copy{display:grid;gap:4px;font-size:11px;line-height:1.45}
+.hero-byline-copy strong{color:#fff;font-size:13px}
+.hero-byline-copy .hero-byline-affiliation{color:#aaa7b0}
+.hero-byline-copy a,.contact-info>a{color:var(--lime);font-weight:750}
+.experiment-verdict{margin:0 0 16px;padding:13px 15px;border-left:3px solid var(--purple);background:#f2effa;color:#302b3d;font-size:12px;line-height:1.65}
+.experiment-legend{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:15px 0 20px}
+.experiment-legend .legend-item{display:flex;align-items:flex-start;gap:7px;padding:10px;background:#f4f2ec;border:1px solid #e3e0d8;font-size:10px;line-height:1.45}
+.experiment-legend .legend-item strong{display:block;margin-left:auto;white-space:nowrap;color:#27252d;font-size:13px}
+.contact-band{max-width:var(--shell);margin:0 auto;padding:68px var(--gutter);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;gap:clamp(28px,5vw,72px);background:#111114;color:#f5f3ee}
+.contact-invite h2{font-size:clamp(38px,5vw,64px);line-height:1;letter-spacing:-.07em;margin:0 0 20px}
+.contact-invite>p:last-child{max-width:42ch;color:#aaa7b0;font-size:13px;line-height:1.75}
+.contact-profile{display:grid;grid-template-columns:112px minmax(0,1fr);gap:22px;padding:24px;background:#1b1a20;border:1px solid #ffffff20}
+.contact-avatar{width:112px;height:142px;border-radius:4px;border-color:#d9ff3f80}
+.contact-info h3{margin:0 0 8px;font-size:22px;letter-spacing:-.04em}
+.contact-info>p:not(.eyebrow){margin:0 0 12px;color:#c3c0c9;font-size:11px;line-height:1.65}
+.contact-info>a{display:inline-block;margin:0 13px 8px 0;font-size:11px}
+.aip-note{margin-top:13px;padding-top:13px;border-top:1px solid #ffffff20}
+.aip-note strong{font-size:11px;color:#fff}
+.aip-note p{margin:5px 0 5px;color:#aaa7b0;font-size:10px;line-height:1.55}
+.aip-note a{font-size:10px;color:#d9ff3f;font-weight:750}
+@media(max-width:900px){.contact-band{grid-template-columns:1fr;padding:54px var(--gutter)}.experiment-legend{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.hero-byline{margin-top:35px;max-width:320px}.hero-avatar{width:52px;height:52px}.hero-byline-copy{font-size:9px}.hero-byline-copy strong{font-size:12px}.contact-band{padding:48px 19px;margin:0 19px}.contact-profile{grid-template-columns:75px minmax(0,1fr);gap:14px;padding:16px}.contact-avatar{width:75px;height:105px}.contact-info h3{font-size:18px}.contact-info>p:not(.eyebrow){font-size:10px}.contact-info>a{font-size:10px}.aip-note{margin-top:10px;padding-top:10px}.experiment-legend .legend-item{font-size:9px;padding:8px}.experiment-legend .legend-item strong{font-size:11px}}

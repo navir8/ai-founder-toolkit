@@ -4,7 +4,7 @@ Publiczna, statyczna strona edukacyjna dla uczestników inQUBE Idea Stage. Dzia�
 
 ## Jak aktualizować materiały
 
-- **content.md** to główny dokument: 21 rozdziałów, przykłady, prompty, źródła, książki i podcasty. Ilustracje rozdziałów wstawiaj składnią Markdown `![opis](assets/nazwa.svg)`; pliki SVG trzymaj w `assets/`.
+- **content.md** to główny dokument: 21 rozdziałów, przykłady, prompty, źródła, książki i podcasty. Portret użyty przy podpisie i kontakcie znajduje się w `assets/kamil-nawirski.jpg`. Ilustracje rozdziałów wstawiaj składnią Markdown `![opis](assets/nazwa.svg)`; pliki SVG trzymaj w `assets/`.
 - **content.json** zawiera dane katalogów oraz wyrenderowaną wersję rozdziałów. Gdy edytujesz prompty lub rozdziały w content.md, uruchom python3 build_content.py, aby odświeżyć treści na stronie.
 - W content.json edytuj osobne listy tools, prompts, sources, books, podcasts, checklist i experiment. Każda lista zawiera dane jednej części biblioteki.
 - Narzędzie dodajesz jako obiekt w tools z nazwą, kategorią, opisem, przykładem użycia, adresem i identyfikatorem logo. Linki do cen i limitów umieszczaj wyłącznie w rozdziale 16 w content.md.

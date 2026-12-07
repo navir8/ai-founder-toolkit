@@ -1470,7 +1470,13 @@ Akademicki Inkubator Przedsiębiorczości Politechniki Wrocławskiej
 
 Mentor startupów i projektów studenckich, przewodniczący Stowarzyszenia Absolwentów Politechniki Wrocławskiej.
 
+kamil.nawirski@pwr.edu.pl
+
 [linkedin.com/in/nawirski](https://www.linkedin.com/in/nawirski)
+
+[AIP PWr — Akademicki Inkubator Przedsiębiorczości](https://inkubator.pwr.edu.pl/)
+
+AIP PWr wspiera przedsiębiorczość akademicką i rozwój pomysłów biznesowych.
 
 [Prezentacja AI Founder Toolkit](https://canva.link/b0ah7ckg76iz3zw)
 
