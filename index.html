@@ -1,91 +1,83 @@
 <!doctype html>
 <html lang="pl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101013">
-  <meta name="description" content="Praktyczny niezbędnik foundera: pomysły, walidacja, AI, MVP, narzędzia, prompty i źródła danych.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111114">
+  <meta name="description" content="AI Founder Toolkit: praktyczna biblioteka narzędzi, promptów, danych i wskazówek od pomysłu do MVP dla founderów.">
   <title>AI Founder Toolkit — od pomysłu do MVP</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="app.js?v=2"></script>
+  <link rel="stylesheet" href="styles.css?v=3"><script defer src="app.js?v=3"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Przejdź do treści</a>
   <header class="topbar">
-    <a class="brand" href="#top" aria-label="AI Founder Toolkit — początek">
-      <span class="brand-mark">AI<span>✳</span></span>
-      <span>FOUNDER<br>TOOLKIT</span>
-    </a>
-    <nav class="topnav" aria-label="Nawigacja główna">
-      <a href="#spis">Spis treści</a><a href="#narzedzia">Narzędzia</a><a href="#prompty">Prompty</a><a href="#zrodla">Dane i API</a>
-    </nav>
-    <a class="canva-top" href="https://canva.link/b0ah7ckg76iz3zw" target="_blank" rel="noopener">Otwórz prezentację <span>↗</span></a>
+    <a class="brand" href="#top" aria-label="AI Founder Toolkit — początek"><span class="brand-mark">AI<span>✳</span></span><span>FOUNDER<br>TOOLKIT</span></a>
+    <nav class="topnav" aria-label="Nawigacja główna"><a href="#spis">Rozdziały</a><a href="#narzedzia">Narzędzia</a><a href="#prompty">Prompty</a><a href="#zrodla">Dane i API</a><a href="#czytelnia">Czytelnia</a></nav>
+    <a class="canva-top" href="https://canva.link/b0ah7ckg76iz3zw" target="_blank" rel="noopener">Prezentacja <span>↗</span></a>
   </header>
-
   <main id="main">
-    <section class="hero" id="top">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="live-dot"></span> inQUBE IDEA STAGE · 9 GRUDNIA 2026</p>
+    <section class="hero" id="top"><div class="hero-inner">
+      <div class="hero-copy"><p class="eyebrow"><span class="live-dot"></span> inQUBE IDEA STAGE · 9 GRUDNIA 2026</p>
         <h1>Pomysł jest Twój.<br><em>AI przyspiesza.</em><br>Klient wybiera.</h1>
         <p class="hero-intro">Praktyczny niezbędnik foundera: od pierwszej obserwacji problemu do prototypu, który możesz pokazać ludziom i sprawdzić w prawdziwym świecie.</p>
-        <div class="hero-actions"><a class="button button-lime" href="https://canva.link/b0ah7ckg76iz3zw" target="_blank" rel="noopener">Zobacz prezentację <span>↗</span></a><a class="text-link" href="#spis">Przejdź do materiałów <span>↓</span></a></div>
+        <div class="hero-actions"><a class="button button-lime" href="https://canva.link/b0ah7ckg76iz3zw" target="_blank" rel="noopener">Otwórz prezentację Canva <span>↗</span></a><a class="text-link" href="#spis">Przejdź do materiałów <span>↓</span></a></div>
         <p class="hero-byline">Kamil Nawirski <span>·</span> Akademicki Inkubator Przedsiębiorczości PWr</p>
       </div>
       <div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><div class="orb-core">AI</div><div class="orb-tag tag-one">POMYSŁ</div><div class="orb-tag tag-two">PROTOTYP</div><div class="orb-tag tag-three">KLIENT</div><span class="spark spark-a">✳</span><span class="spark spark-b">✳</span></div>
-      <div class="hero-bottom"><span>NOTATKI · LINKI · PROMPTY</span><span>21 ROZDZIAŁÓW <b>↘</b></span></div>
+    </div><div class="hero-bottom"><span>NOTATKI · LINKI · PROMPTY</span><span>21 ROZDZIAŁÓW <b>↘</b></span></div></section>
+
+    <section class="quick-start" aria-label="Szybkie przejścia">
+      <a href="https://canva.link/b0ah7ckg76iz3zw" target="_blank" rel="noopener"><span>01</span>Prezentacja Canva ↗</a><a href="#r-3"><span>02</span>Sprawdź swój pomysł</a><a href="#prompty"><span>03</span>Gotowe prompty</a><a href="#narzedzia"><span>04</span>Narzędzia AI</a><a href="#r-6"><span>05</span>Zbuduj MVP</a><a href="#zrodla"><span>06</span>Otwarte dane i API</a><a href="#r-12"><span>07</span>Bezpieczeństwo i RODO</a><a href="#czytelnia"><span>08</span>Książki i podcasty</a><a href="#checklista"><span>09</span>Checklista foundera</a>
     </section>
 
-    <section class="quick-start" aria-label="Szybkie skróty">
-      <div><span class="quick-num">01</span><a href="#r-3">Sprawdź, czy problem istnieje <span>↗</span></a></div>
-      <div><span class="quick-num">02</span><a href="#r-6">Zaprojektuj małe MVP <span>↗</span></a></div>
-      <div><span class="quick-num">03</span><a href="#prompty">Skopiuj prompt do pracy <span>↗</span></a></div>
+    <section class="idea-callout" aria-labelledby="idea-title"><div class="idea-mark" aria-hidden="true">100<span>?</span></div><div class="idea-copy">
+      <p class="eyebrow">NAJPIERW CZŁOWIEK, POTEM NARZĘDZIE</p>
+      <h2 id="idea-title">AI może zaproponować Ci 100 pomysłów na biznes. <em>Ale nie wie, za który z nich ludzie rzeczywiście zapłacą.</em></h2>
+      <p>AI przyspiesza pracę foundera: pomaga analizować informacje, generować hipotezy, przygotowywać eksperymenty, budować prototypy i testować rozwiązania. Nie zastępuje jednak rozmów z klientami, obserwacji ich zachowań i weryfikacji rzeczywistego popytu.</p>
+      <div class="question-grid"><span>Czy rozwiązujesz realny problem?</span><span>Czy ktoś potrzebuje Twojego rozwiązania?</span><span>Jak radzi sobie dziś?</span><span>Czy zapłaci za lepsze rozwiązanie?</span></div>
+      <strong class="idea-punchline">AI skraca drogę od pomysłu do produktu. Nie skraca drogi do zrozumienia klienta.</strong>
+    </div></section>
+
+    <section class="section contents-section" id="spis"><div class="section-heading"><div><p class="eyebrow">MATERIAŁY DO PRACY</p><h2>21 rozdziałów</h2></div><p class="section-note">Wyszukaj w rozdziałach, promptach, narzędziach, książkach i źródłach danych. Każdy temat ma własny link.</p></div>
+      <div class="contents-layout"><aside class="contents-aside" aria-label="Nawigacja po rozdziałach"><div class="toc-sticky">
+        <label class="searchbox"><span aria-hidden="true">⌕</span><input id="site-search" type="search" placeholder="Szukaj w całej bibliotece…" autocomplete="off" aria-label="Szukaj w całej bibliotece"><kbd>⌘ K</kbd></label><div id="search-status" class="search-status" aria-live="polite"></div>
+        <div class="toc-progress"><span id="progress-label">0 / 21 przeczytanych</span><div class="progress-track"><i id="progress-bar"></i></div></div>
+        <details class="toc-disclosure" id="toc-disclosure"><summary>Spis treści <span aria-hidden="true">⌄</span></summary><ol id="chapter-list" class="chapter-list"></ol></details>
+      </div></aside><div id="chapter-details" class="chapter-details"></div></div>
     </section>
 
-    <section class="section contents-section" id="spis">
-      <div class="section-heading"><div><p class="eyebrow">ZACZNIJ TUTAJ</p><h2>Spis treści</h2></div><p class="section-note">Wybierz temat albo wpisz hasło w wyszukiwarkę. Materiały są ułożone tak, by można było z nich korzystać podczas warsztatu i później.</p></div>
-      <label class="searchbox"><span aria-hidden="true">⌕</span><input id="site-search" type="search" placeholder="Szukaj w rozdziałach, promptach i narzędziach…" autocomplete="off"><kbd>⌘ K</kbd></label>
-      <div id="search-status" class="search-status" aria-live="polite"></div>
-      <div class="contents-layout"><aside class="contents-aside"><p>OD PROBLEMU DO PIERWSZYCH TESTÓW</p><div class="toc-progress"><span id="progress-label">0 / 21 przeczytanych</span><div class="progress-track"><i id="progress-bar"></i></div></div><a href="#checklista">Otwórz checklistę foundera <span>↗</span></a></aside><ol id="chapter-list" class="chapter-list"></ol></div>
+    <section class="section tools-section" id="narzedzia"><div class="section-heading"><div><p class="eyebrow">OD KRYTYKI DO PUBLIKACJI</p><h2>Narzędzia AI</h2></div><p class="section-note">Najpierw narzędzia z prezentacji, w kolejności omawianych zastosowań. Każda karta podpowiada pierwszy praktyczny krok foundera.</p></div>
+      <div class="filter-row" id="tool-filters" aria-label="Filtruj narzędzia"></div><div id="tool-catalog"></div><p class="catalog-note">Cenniki i limity zmieniają się. Link prowadzi do oficjalnej strony planów; sprawdź warunki przed wyborem płatnej subskrypcji.</p>
     </section>
 
-    <section class="section tools-section" id="narzedzia">
-      <div class="section-heading"><div><p class="eyebrow">DOBIERZ NARZĘDZIE DO ZADANIA</p><h2>Biblioteka narzędzi</h2></div><p class="section-note">Nie potrzebujesz wszystkich. Wybierz kilka, które pomagają wykonać konkretny krok.</p></div>
-      <div class="filter-row" id="tool-filters" aria-label="Filtruj narzędzia"></div>
-      <div id="tool-grid" class="tool-grid"></div>
+    <section class="section prompt-section" id="prompty"><div class="section-heading"><div><p class="eyebrow">KOPIUJ · UZUPEŁNIJ · SPRAWDŹ</p><h2>Biblioteka promptów</h2></div><p class="section-note">Zebrane prompty z rozdziałów i dodatkowe wersje. Dłuższy tekst rozwija się po kliknięciu; kopiowanie obejmuje pełną treść.</p></div>
+      <div class="filter-row" id="prompt-filters" aria-label="Filtruj prompty"></div><div id="prompt-grid" class="prompt-grid"></div>
     </section>
 
-    <section class="section prompt-section" id="prompty">
-      <div class="section-heading"><div><p class="eyebrow">KOPIUJ, UZUPEŁNIJ, SPRAWDŹ</p><h2>Biblioteka promptów</h2></div><p class="section-note">Zastąp nawiasy kwadratowe własnymi informacjami. Prompt jest punktem wyjścia — zweryfikuj odpowiedź u ludzi i w źródłach.</p></div>
-      <div class="filter-row" id="prompt-filters" aria-label="Filtruj prompty"></div>
-      <div id="prompt-grid" class="prompt-grid"></div>
+    <section class="section experiment-section" id="eksperyment-50"><div class="section-heading"><div><p class="eyebrow">SPRAWDŹ ODPOWIEDZI MODELU</p><h2>50 sposobów na klienta</h2></div><p class="section-note">Eksperyment Marka Jankowskiego z książki „Jak zdobyć klienta. 60 szybkich sposobów dla soloprzedsiębiorców”.</p></div>
+      <div class="experiment-layout"><div class="experiment-card"><div class="experiment-top"><div><span class="book-placeholder experiment-cover" aria-label="Typograficzna karta książki — brak zgody na wykorzystanie okładki"><b>JAK<br>ZDOBYĆ<br>KLIENTA</b><small>MAREK JANKOWSKI</small></span></div><div><p class="eyebrow">JEDEN EKSPERYMENT · LIPIEC 2026</p><h3>Wyniki oceny autora</h3><p class="muted">ChatGPT wygenerował 50 sposobów pozyskania klientów według określonych kryteriów kosztu, rodzaju działalności i czasu do efektu.</p></div></div>
+        <div id="experiment-dots" class="experiment-dots" role="img" aria-label="50 odpowiedzi ocenionych przez autora"></div><div id="experiment-legend" class="experiment-legend"></div>
+        <p class="experiment-caveat">To pojedynczy eksperyment i ocena autora — nie uniwersalny benchmark skuteczności AI. Wynik może zależeć od promptu, modelu, wersji i sposobu oceny.</p>
+      </div><aside class="experiment-prompt"><span class="prompt-category">PROMPT MARKA JANKOWSKIEGO</span><p class="muted">Powtórz próbę w różnych modelach i samodzielnie sprawdź, czy odpowiedzi spełniają warunki.</p><pre id="marek-prompt"></pre><button class="copy-button" data-copy-target="marek-prompt" type="button">Kopiuj prompt</button></aside></div>
+      <p class="idea-punchline experiment-punchline">AI generuje odpowiedzi. Ty musisz ocenić ich wartość.</p>
     </section>
 
-    <section class="feature-band"><div><p class="eyebrow">PAMIĘTAJ</p><h2>AI skraca drogę<br>od pomysłu do produktu.<br><em>Nie skraca drogi do klienta.</em></h2></div><p>Prototyp możesz zbudować szybko. To rozmowy, obserwacje i testy pokażą, czy rozwiązujesz problem, za który ktoś chce zapłacić.</p></section>
-
-    <section class="section sources-section" id="zrodla">
-      <div class="section-heading"><div><p class="eyebrow">POLSKA · WROCŁAW · ŚWIAT</p><h2>Źródła danych i API</h2></div><p class="section-note">Zanim pobierzesz dane, sprawdź licencję, warunki API, aktualność i możliwość ponownego wykorzystania.</p></div>
-      <div class="filter-row" id="data-filters" aria-label="Filtruj źródła danych"></div>
-      <div id="data-grid" class="data-grid"></div>
-      <div class="api-callout"><span class="api-symbol">↔</span><div><strong>API i MCP pełnią różne role</strong><p>API pozwala aplikacjom wymieniać dane i polecenia. MCP daje asystentowi AI ustandaryzowany sposób korzystania z narzędzi i źródeł. Serwer MCP może korzystać z API.</p></div></div>
+    <section class="section sources-section" id="zrodla"><div class="section-heading"><div><p class="eyebrow">POLSKA · WROCŁAW · ŚWIAT</p><h2>Otwarte dane i API</h2></div><p class="section-note">Katalog rozróżnia API, katalogi, pliki/portale, biblioteki i usługi komercyjne. Sprawdź licencję, limity, aktualność i możliwość użycia w projekcie.</p></div>
+      <div class="source-filters"><label>Obszar <select id="source-region-filter" aria-label="Filtruj źródła według obszaru"></select></label><label>Rodzaj źródła <select id="source-type-filter" aria-label="Filtruj według rodzaju źródła"></select></label></div>
+      <div id="data-grid" class="data-grid"></div><div class="api-callout"><span class="api-symbol">↔</span><div><strong>API i MCP pełnią różne role</strong><p>API pozwala aplikacjom wymieniać dane i polecenia. MCP daje asystentowi AI ustandaryzowany sposób korzystania z narzędzi i źródeł. Serwer MCP może korzystać z API.</p></div></div>
     </section>
 
-    <section class="section reading-section" id="czytelnia">
-      <div class="section-heading"><div><p class="eyebrow">ROZWIJAJ WARSZTAT</p><h2>Książki i podcasty</h2></div><p class="section-note">Kilka punktów startowych do pracy nad problemem, produktem, klientami i odpowiedzialnym wykorzystaniem AI.</p></div>
-      <h3 class="subhead">Książki</h3><div id="book-grid" class="book-grid"></div>
-      <h3 class="subhead podcast-title">Podcasty</h3><div id="podcast-list" class="podcast-list"></div>
+    <section class="section reading-section" id="czytelnia"><div class="section-heading"><div><p class="eyebrow">ROZWIJAJ WARSZTAT</p><h2>Książki i podcasty</h2></div><p class="section-note">Siedem książek z prezentacji i polecenia prowadzącego. Okładki zastępują karty typograficzne tam, gdzie nie znaleziono materiału z jasną licencją do ponownego użycia.</p></div>
+      <h3 class="subhead">Biblioteka książek</h3><div id="book-grid" class="book-grid"></div><details class="extra-reading"><summary>Dodatkowe lektury <span id="extra-book-count"></span></summary><div id="extra-book-grid" class="book-grid"></div></details>
+      <h3 class="subhead podcast-title">Podcasty polecane przez prowadzącego</h3><div id="podcast-list" class="podcast-list"></div><details class="extra-reading extra-podcasts"><summary>Dodatkowe podcasty z poprzedniej wersji <span id="extra-podcast-count"></span></summary><div id="extra-podcast-list" class="podcast-list"></div></details>
     </section>
 
-    <section class="section checklist-section" id="checklista">
-      <div class="section-heading"><div><p class="eyebrow">NASTĘPNY KROK</p><h2>Checklista foundera</h2></div><p class="section-note">Zapis postępu zostaje w tej przeglądarce. Zacznij od problemu i małego eksperymentu.</p></div>
+    <section class="section checklist-section" id="checklista"><div class="section-heading"><div><p class="eyebrow">NASTĘPNY KROK</p><h2>Checklista foundera</h2></div><p class="section-note">Postęp zostaje zapisany w tej przeglądarce. Zacznij od rozmów, a nie od rozbudowanej aplikacji.</p></div>
       <div class="checklist-wrap"><div id="checklist-items" class="checklist-items"></div><div class="checklist-summary"><span id="checklist-count">0 / 0</span><div class="progress-track"><i id="checklist-bar"></i></div><button id="reset-checklist" class="reset-button" type="button">Wyczyść postęp</button></div></div>
     </section>
-
-    <section class="contact-band" id="kontakt"><div><p class="eyebrow">NA KONIEC</p><h2>Najpierw zrozum.<br><em>Potem buduj.</em></h2></div><div><p>Zacznij od rozmowy z człowiekiem. Sprawdź, czy problem jest ważny. Dopiero potem uruchom narzędzia AI.</p><a class="button button-lime" href="https://canva.link/b0ah7ckg76iz3zw" target="_blank" rel="noopener">Wróć do prezentacji <span>↗</span></a></div></section>
+    <section class="contact-band" id="kontakt"><div><p class="eyebrow">NA KONIEC</p><h2>Najpierw zrozum.<br><em>Potem buduj.</em></h2></div><div><p>Zacznij od rozmowy z człowiekiem. Sprawdź, czy problem jest ważny. Dopiero potem uruchom narzędzia AI.</p><a class="button button-lime" href="https://canva.link/b0ah7ckg76iz3zw" target="_blank" rel="noopener">Wróć do prezentacji ↗</a></div></section>
   </main>
-  <footer class="footer"><a class="brand" href="#top"><span class="brand-mark">AI<span>✳</span></span><span>FOUNDER<br>TOOLKIT</span></a><p>inQUBE Idea Stage · 9 grudnia 2026<br>Treść strony jest utrzymywana w pliku <code>content.md</code>.</p><a href="#top">Na górę ↑</a></footer>
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
-</body>
-</html>
+  <footer class="footer"><a class="brand" href="#top"><span class="brand-mark">AI<span>✳</span></span><span>FOUNDER<br>TOOLKIT</span></a><p>inQUBE Idea Stage · 9 grudnia 2026<br>Treści można aktualizować w pliku <code>content.md</code> i danych JSON w repozytorium.</p><a href="#spis">Wróć do spisu treści ↑</a></footer>
+  <a class="back-to-toc" href="#spis" aria-label="Wróć do spisu treści">↑<span>Spis treści</span></a><div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body></html>

@@ -295,6 +295,14 @@ Dla każdego podaj:
 
 Na końcu wskaż eksperyment, od którego powinienem zacząć, i uzasadnij wybór.
 
+### **Szybkie iterowanie – lekcja z The 5**
+
+W książce Tomasza Karwatki „The 5. Pierwsze pięć lat prowadzenia firmy” pojawia się przykład poprawiania oprogramowania w trakcie konferencji, aby kolejne osoby mogły skorzystać z ulepszonego rozwiązania. Nie dopowiadam szczegółów tej historii bez dodatkowego, wiarygodnego źródła. Praktyczna lekcja jest prosta: skracaj czas między informacją zwrotną a kolejnym testem.
+
+**Informacja zwrotna → Poprawka → Wdrożenie → Kolejny test → Informacja zwrotna**
+
+AI i vibe coding mogą przyspieszyć analizę zgłoszeń, przygotowanie zmiany w interfejsie lub kodzie i zbudowanie kolejnej wersji. Przed wdrożeniem sprawdź zmianę, a potem pokaż ją użytkownikom. **Przewagą jest szybkość uczenia się.**
+
 ## **7. FocusSpot – od pomysłu do działającej aplikacji**
 
 FocusSpot to demonstracyjna aplikacja przedstawiająca ogólnopolską mapę miejsc do nauki i pracy: bibliotek, kawiarni, coworków oraz przestrzeni uczelnianych.
@@ -642,6 +650,16 @@ Narzędzia: [Claude Code](https://www.anthropic.com/claude-code), [OpenAI Codex]
 
 Przy wyborze platformy sprawdź, czy możesz wyeksportować kod i dane, przenieść aplikację na inny hosting oraz rozwijać ją bez uzależnienia od jednego dostawcy.
 
+### **Publikowanie i hostowanie własnych projektów**
+
+Gotowy prototyp możesz opublikować jako stronę lub aplikację. GitHub Pages dobrze wystarcza dla statycznych materiałów, Netlify i Vercel wspierają wdrożenia projektów webowych, a Hostinger oferuje hosting, domeny i kreator AI. Hostinger Horizons jest obecnie przekierowywany na polską stronę Kreatora AI / AI Builder; oficjalna oferta opisuje tworzenie stron i aplikacji webowych z instrukcji tekstowych, edycję kodu, integracje oraz uruchomienie z hostingiem. Limity kredytów AI i ceny zależą od planu, a cennik pokazuje również cenę odnowienia — sprawdź warunki przed zakupem.
+
+- [Hostinger — hosting i domeny](https://www.hostinger.com/pl)
+- [Hostinger Horizons / aktualny Kreator AI](https://www.hostinger.com/pl/horizons)
+- [Oficjalny cennik AI Builder](https://www.hostinger.com/pl/ai-builder/pricing)
+
+Nie wybieraj płatnego hostingu, zanim wiesz, czego wymaga prototyp. Dla statycznej strony wystarczy najprostszy hosting; aplikacja z bazą, logowaniem lub backendem może wymagać innej konfiguracji.
+
 ## **10. API i MCP – jak połączyć aplikacje i dane?**
 
 ### **API – Application Programming Interface**
@@ -855,6 +873,12 @@ Nie wymyślaj endpointów ani parametrów, których nie ma w dokumentacji.
 
 **Otwarte dane nie zawsze oznaczają dowolność wykorzystania.** Sprawdź licencję, obowiązek wskazania źródła, limity zapytań i warunki użycia komercyjnego.
 
+### **Jak czytać katalog źródeł**
+
+Katalog rozróżnia działające API, katalogi zbiorów, portale i pliki do pobrania, biblioteki programistyczne oraz usługi komercyjne. Sam portal z danymi nie zawsze udostępnia API. Dla każdego źródła sprawdź dokumentację, licencję, wymagany klucz, limity, częstotliwość aktualizacji i warunki użycia komercyjnego.
+
+We Wrocławiu zacznij od Otwarte Dane Wrocławia, danych.gov.pl, OpenStreetMap / OpenFreeMap, Geoportalu, GUS, KRS, danych komunikacyjnych oraz źródeł pogody i środowiska. W katalogu znajdziesz także międzynarodowe i komercyjne alternatywy.
+
 ## **12. Bezpieczeństwo aplikacji i RODO**
 
 **To, że aplikacja działa, nie oznacza, że działa bezpiecznie.**
@@ -988,6 +1012,23 @@ Zaproponuj plan działania na 14 dni.
 Uwzględnij bezpośrednie rozmowy, partnerstwa, networking, kanały komunikacji, testowanie ceny i sposób zbierania informacji zwrotnej.
 
 Nie proponuj na początku kosztownej kampanii reklamowej. Skup się na działaniach, które pozwolą mi jednocześnie pozyskać klienta i lepiej zrozumieć jego potrzeby.
+
+### **Eksperyment Marka Jankowskiego: 50 sposobów na klienta**
+
+Pod koniec lipca 2026 roku Marek Jankowski poprosił ChatGPT o 50 sposobów pozyskania transakcji przez soloprzedsiębiorcę, przy kryteriach dotyczących kosztu, rodzaju działalności i czasu do efektu. W ocenie autora 21 sposobów było skutecznych (42%), 19 nie spełniało kryteriów (38%), 5 było wątpliwych (10%), a 5 niebezpiecznych (10%).
+
+To pojedynczy eksperyment i ocena autora książki „Jak zdobyć klienta. 60 szybkich sposobów dla soloprzedsiębiorców” (2026), a nie uniwersalny benchmark skuteczności AI. Powtórz próbę w kilku modelach i samodzielnie sprawdź wszystkie odpowiedzi.
+
+### **Prompt: 50 sposobów na pozyskanie klienta**
+
+Wymień 50 sposobów na zdobycie klienta (dokonanie przez niego zakupu w mojej firmie). Podaj tylko sposoby, które:
+- mogę zastosować jako soloprzedsiębiorca, nie mając ani jednego pracownika,
+- sprawdzają się u osób oferujących usługi lub produkty cyfrowe,
+- nie wymagają dużych inwestycji finansowych.
+
+Najważniejszy warunek: podaj tylko takie sposoby, które przyniosą efekt w postaci nowych transakcji w ciągu maksymalnie 3 tygodni.
+
+**AI generuje odpowiedzi. Ty musisz ocenić ich wartość.**
 
 ## **14. Budowanie społeczności i tworzenie treści**
 
@@ -1308,50 +1349,33 @@ Paul Jarvis
 
 Budowanie biznesu, który nie musi stale zwiększać zatrudnienia i skali, żeby dobrze funkcjonować.
 
-## **19. Polecane podcasty**
+## **19. Podcasty polecane przez prowadzącego**
 
-**Zaprojektuj Swoje Życie**
+Poniższe podcasty rozwijają tematy przedsiębiorczości, sprzedaży, marketingu i budowania własnej drogi.
 
-Maciej Filipkowski
+### **Zaprojektuj Swoje Życie**
 
-Przedsiębiorczość, decyzje zawodowe, doświadczenia founderów i rozwój osobisty.
+Maciej Filipkowski. Rozmowy z przedsiębiorcami, doświadczenia biznesowe, decyzje zawodowe i budowanie własnej ścieżki.
 
-[Słuchaj podcastu](https://zaprojektujswojezycie.pl)
+[Otwórz kanał YouTube](https://www.youtube.com/@ZSZ)
 
-**Interesy**
+### **Interesy**
 
-Bartosz Majewski
+Bartosz Majewski. Biznes, sprzedaż, inwestycje, zarządzanie i doświadczenia przedsiębiorców.
 
-Biznes, sprzedaż, inwestycje i doświadczenia przedsiębiorców.
+[Otwórz kanał YouTube](https://www.youtube.com/@interesy_podcast)
 
-[Słuchaj na YouTube](https://www.youtube.com/results?search_query=Interesy+Bartosz+Majewski+podcast)
+### **Mała Wielka Firma**
 
-**Mała Wielka Firma**
+Marek Jankowski. Soloprzedsiębiorczość, pozyskiwanie klientów, marketing i prowadzenie małej firmy.
 
-Marek Jankowski
+[Strona podcastu](https://malawielkafirma.pl/)
 
-Soloprzedsiębiorczość, pozyskiwanie klientów, marketing i prowadzenie małej firmy.
+### **Konkretnie o marketingu**
 
-[Słuchaj podcastu](https://malawielkafirma.pl) · [YouTube](https://l.malawielkafirma.pl/youtube)
+Artur Jabłoński. Praktyczny marketing, sprzedaż, reklama i pozyskiwanie klientów.
 
-**Konkretnie o marketingu**
-
-Artur Jabłoński
-
-Marketing, sprzedaż, reklama i praktyczne pozyskiwanie klientów.
-
-[Słuchaj na YouTube](https://www.youtube.com/results?search_query=Konkretnie+o+marketingu+Artur+Jab%C5%82o%C5%84ski)
-
-Dodatkowe źródła wiedzy o AI i startupach:
-
-| Źródło                                                                              | Tematyka                                    |
-| ----------------------------------------------------------------------------------- | ------------------------------------------- |
-| [Y Combinator Library](https://www.ycombinator.com/library)  | Startupy, walidacja, produkt i sprzedaż     |
-| [Y Combinator Startup School](https://www.startupschool.org) | Bezpłatne materiały dla founderów           |
-| [One Useful Thing](https://www.oneusefulthing.org)           | Ethan Mollick – praktyczne wykorzystanie AI |
-| [Hugging Face Learn](https://huggingface.co/learn)           | Kursy dotyczące AI                          |
-| [DeepLearning.AI](https://www.deeplearning.ai)               | Kursy i materiały edukacyjne                |
-| [Elements of AI](https://www.elementsofai.com)               | Podstawy sztucznej inteligencji             |
+[Strona podcastu](https://arturjablonski.com/podcast-konkretnie-o-marketingu/)
 
 ## **20. Checklista foundera – co zrobić po warsztatach?**
 

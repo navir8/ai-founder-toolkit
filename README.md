@@ -1,22 +1,24 @@
 # AI Founder Toolkit
 
-Statyczna, responsywna strona z materiałami dla uczestników inQUBE Idea Stage. Działa na GitHub Pages bez serwera i bez bazy danych.
+Publiczna, statyczna strona edukacyjna dla uczestników inQUBE Idea Stage. Działa na GitHub Pages bez serwera i bazy danych.
 
-## Edycja treści
+## Jak aktualizować materiały
 
-- `content.md` jest głównym plikiem materiałów: zawiera 21 rozdziałów, komplet promptów, katalog narzędzi i API, książki, podcasty oraz kartę pracy.
-- `content.json` przechowuje katalog kart i wersję HTML rozdziałów wyświetlaną na stronie. Po edycji `content.md` odśwież go skryptem `python3 build_content.py`.
-- Edytuj `content.md` jak zwykły dokument Markdown. Potem uruchom `python3 build_content.py`, aby odświeżyć wyświetlaną wersję treści.
-- W `content.json` możesz edytować karty narzędzi, API, książek, podcastów i checklistę; zachowaj poprawną składnię JSON.
-- `index.html` zawiera strukturę strony, `styles.css` jej wygląd, a `app.js` wyszukiwarkę, filtry, kopiowanie promptów i checklistę.
-- Po zapisaniu zmian GitHub Pages opublikuje je automatycznie po krótkiej chwili.
+- **content.md** to główny dokument: 21 rozdziałów, przykłady, prompty, źródła, książki i podcasty.
+- **content.json** zawiera dane katalogów oraz wyrenderowaną wersję rozdziałów. Gdy edytujesz prompty lub rozdziały w content.md, uruchom python3 build_content.py, aby odświeżyć treści na stronie.
+- W content.json edytuj osobne listy tools, prompts, sources, books, podcasts, checklist i experiment. Każda lista zawiera dane jednej części biblioteki.
+- Narzędzie dodajesz jako obiekt w tools z nazwą, kategorią, opisem, przykładem użycia, adresem i opcjonalnym cennikiem oraz identyfikatorem logo.
+- Źródło dodaj w sources; pola region i type zasilają filtry obszaru i rodzaju danych.
+- Książki i podcasty dodajesz odpowiednio do books i podcasts. Grafiki książek są typograficznymi kartami zastępczymi, dopóki nie ma jasnej zgody na wykorzystanie okładki.
+- index.html określa strukturę, styles.css wygląd i responsywność, a app.js wyszukiwarkę, filtry, kopiowanie, checklistę i aktywny rozdział.
+- Strona używa zewnętrznych fontów Google Fonts oraz ikon marek z Simple Icons. Jeśli ikona marki nie jest dostępna, karta wyświetla inicjały.
+
+## Lokalny podgląd i kontrola
+
+Otwórz index.html lub uruchom w katalogu repozytorium polecenie python3 -m http.server 8000, a następnie odwiedź http://localhost:8000. Przed publikacją możesz sprawdzić składnię danych poleceniem python3 -m json.tool content.json i JavaScript node --check app.js.
 
 ## Publikacja
 
-Repozytorium jest przeznaczone do publicznego GitHub Pages. W ustawieniach repozytorium wybierz **Settings → Pages → Deploy from a branch → main → /(root) → Save**. Publiczny adres będzie miał postać `https://navir8.github.io/ai-founder-toolkit/`.
+Repozytorium publikuje stronę przez Settings → Pages → Deploy from a branch → main → /(root). Publiczny adres pozostaje https://navir8.github.io/ai-founder-toolkit/; zmiany publikują się automatycznie po zapisie na gałęzi main.
 
-Przed dodaniem nowych materiałów sprawdź, czy nie zawierają sekretów, kluczy API, prywatnych danych ani treści, których nie można udostępnić publicznie. Nie umieszczaj kluczy API w plikach strony.
-
-## Lokalny podgląd
-
-Możesz otworzyć `index.html` bezpośrednio w przeglądarce. Jeżeli przeglądarka blokuje pobieranie `content.json` z pliku lokalnego, uruchom prosty serwer statyczny w katalogu repozytorium, np. `python3 -m http.server 8000`, a następnie otwórz `http://localhost:8000`.
+Przed publikacją sprawdź, czy treści nie zawierają sekretów, kluczy API ani prywatnych danych. Katalogi narzędzi, API i cenniki odsyłają do oficjalnych stron; sprawdzaj aktualne warunki bezpośrednio u dostawcy.
