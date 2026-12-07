@@ -55,27 +55,21 @@ AI wspiera poszczególne role. Ty podejmujesz decyzje i odpowiadasz za wynik.
 | Designer   | Makiety, grafiki, prezentacje          |
 | Developer  | Prototypy, aplikacje, automatyzacje    |
 
-**AI jest mnożnikiem kompetencji.** Im więcej rozumiesz z obszaru, w którym działasz, tym lepiej potrafisz wykorzystać możliwości narzędzi i ocenić efekty ich pracy.
+![Diagram z prezentacji: founder w centrum, wspierany przez role badacza, stratega, copywritera, designera, developera i analityka](assets/one-person-army.svg)
+
+**AI wzmacnia kompetencje foundera.** Im więcej rozumiesz z obszaru, w którym działasz, tym lepiej potrafisz wykorzystać możliwości narzędzi i ocenić efekty ich pracy.
 
 ## **2. Jak działają modele językowe i jakie mają ograniczenia?**
 
 LLM (Large Language Model) to duży model językowy. Jednym z podstawowych mechanizmów jego działania jest przewidywanie kolejnych tokenów na podstawie kontekstu i wzorców poznanych podczas treningu.
 
-Uproszczony przykład przewidywania kolejnego fragmentu tekstu
+Uproszczony przykład przewidywania kolejnego fragmentu tekstu. Model widzi początek „Chcę założyć fir…” i może przewidywać różne kontynuacje:
 
-## **Chcę założyć fir…**
-
-mę
-
-68%
-
-anę
-
-21%
-
-ankę
-
-11%
+| Pełna kontynuacja | Prawdopodobieństwo poglądowe |
+| ---------------- | ---------------------------- |
+| firmę            | 68%                          |
+| firanę           | 21%                          |
+| firankę          | 11%                          |
 
 Wartości poglądowe, nie rzeczywisty pomiar modelu.
 
@@ -537,8 +531,6 @@ Szybkie tworzenie prezentacji, dokumentów i materiałów wizualnych na podstawi
 
 Zamiana tekstu na diagramy, schematy, infografiki i wizualizacje procesów.
 
-[Plany i limity](https://www.napkin.ai/pricing/)
-
 [**Miro**](https://miro.com)
 
 Burze mózgów, mapy myśli, Business Model Canvas, Customer Journey Map i warsztaty zespołowe.
@@ -652,11 +644,10 @@ Przy wyborze platformy sprawdź, czy możesz wyeksportować kod i dane, przenie�
 
 ### **Publikowanie i hostowanie własnych projektów**
 
-Gotowy prototyp możesz opublikować jako stronę lub aplikację. GitHub Pages dobrze wystarcza dla statycznych materiałów, Netlify i Vercel wspierają wdrożenia projektów webowych, a Hostinger oferuje hosting, domeny i kreator AI. Hostinger Horizons jest obecnie przekierowywany na polską stronę Kreatora AI / AI Builder; oficjalna oferta opisuje tworzenie stron i aplikacji webowych z instrukcji tekstowych, edycję kodu, integracje oraz uruchomienie z hostingiem. Limity kredytów AI i ceny zależą od planu, a cennik pokazuje również cenę odnowienia — sprawdź warunki przed zakupem.
+Gotowy prototyp możesz opublikować jako stronę lub aplikację. GitHub Pages dobrze wystarcza dla statycznych materiałów, Netlify i Vercel wspierają wdrożenia projektów webowych, a Hostinger oferuje hosting, domeny i kreator AI. Hostinger Horizons jest obecnie przekierowywany na polską stronę Kreatora AI / AI Builder; oficjalna oferta opisuje tworzenie stron i aplikacji webowych z instrukcji tekstowych, edycję kodu, integracje oraz uruchomienie z hostingiem. Aktualne warunki sprawdź na stronie dostawcy.
 
 - [Hostinger — hosting i domeny](https://www.hostinger.com/pl)
 - [Hostinger Horizons / aktualny Kreator AI](https://www.hostinger.com/pl/horizons)
-- [Oficjalny cennik AI Builder](https://www.hostinger.com/pl/ai-builder/pricing)
 
 Nie wybieraj płatnego hostingu, zanim wiesz, czego wymaga prototyp. Dla statycznej strony wystarczy najprostszy hosting; aplikacja z bazą, logowaniem lub backendem może wymagać innej konfiguracji.
 

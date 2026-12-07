@@ -4,10 +4,10 @@ Publiczna, statyczna strona edukacyjna dla uczestników inQUBE Idea Stage. Dzia�
 
 ## Jak aktualizować materiały
 
-- **content.md** to główny dokument: 21 rozdziałów, przykłady, prompty, źródła, książki i podcasty.
+- **content.md** to główny dokument: 21 rozdziałów, przykłady, prompty, źródła, książki i podcasty. Ilustracje rozdziałów wstawiaj składnią Markdown `![opis](assets/nazwa.svg)`; pliki SVG trzymaj w `assets/`.
 - **content.json** zawiera dane katalogów oraz wyrenderowaną wersję rozdziałów. Gdy edytujesz prompty lub rozdziały w content.md, uruchom python3 build_content.py, aby odświeżyć treści na stronie.
 - W content.json edytuj osobne listy tools, prompts, sources, books, podcasts, checklist i experiment. Każda lista zawiera dane jednej części biblioteki.
-- Narzędzie dodajesz jako obiekt w tools z nazwą, kategorią, opisem, przykładem użycia, adresem i opcjonalnym cennikiem oraz identyfikatorem logo.
+- Narzędzie dodajesz jako obiekt w tools z nazwą, kategorią, opisem, przykładem użycia, adresem i identyfikatorem logo. Linki do cen i limitów umieszczaj wyłącznie w rozdziale 16 w content.md.
 - Źródło dodaj w sources; pola region i type zasilają filtry obszaru i rodzaju danych.
 - Książki i podcasty dodajesz odpowiednio do books i podcasts. Okładki podcastów podawaj w polu `artwork`; gdy grafiki nie ma, strona pokaże kartę typograficzną. Grafiki książek są typograficznymi kartami zastępczymi, dopóki nie ma jasnej zgody na wykorzystanie okładki.
 - index.html określa strukturę, styles.css wygląd i responsywność, a app.js wyszukiwarkę, filtry, kopiowanie, checklistę i aktywny rozdział.
@@ -21,4 +21,4 @@ Otwórz index.html lub uruchom w katalogu repozytorium polecenie python3 -m http
 
 Repozytorium publikuje stronę przez Settings → Pages → Deploy from a branch → main → /(root). Publiczny adres pozostaje https://navir8.github.io/ai-founder-toolkit/; zmiany publikują się automatycznie po zapisie na gałęzi main.
 
-Przed publikacją sprawdź, czy treści nie zawierają sekretów, kluczy API ani prywatnych danych. Katalogi narzędzi, API i cenniki odsyłają do oficjalnych stron; sprawdzaj aktualne warunki bezpośrednio u dostawcy.
+Przed publikacją sprawdź, czy treści nie zawierają sekretów, kluczy API ani prywatnych danych. Katalog narzędzi odsyła do oficjalnych stron; ceny i limity sprawdzaj w rozdziale 16 oraz bezpośrednio u dostawcy.

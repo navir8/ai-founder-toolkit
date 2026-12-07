@@ -41,12 +41,21 @@ PROMPT_WHEN = {
 }
 
 def inline(text):
-    text = html.escape(text.strip(), quote=False)
+    images = []
+    def stash_image(match):
+        images.append((match.group(1), match.group(2)))
+        return f'\x00IMG{len(images)-1}\x00'
+    text = re.sub(r'!\[([^\]]*)\]\((assets/[A-Za-z0-9._/-]+)\)', stash_image, text.strip())
+    text = html.escape(text, quote=False)
     text = re.sub(r'\[([^\]]+)\]\((https?://[^\s)]+)\)', r'<a href="\2" target="_blank" rel="noopener noreferrer">\1 ↗</a>', text)
     text = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', text)
     text = re.sub(r'\*(.+?)\*', r'<em>\1</em>', text)
     tick=chr(96)
-    return re.sub(tick+r'(.+?)'+tick, r'<code>\1</code>', text)
+    text = re.sub(tick+r'(.+?)'+tick, r'<code>\1</code>', text)
+    for i, (alt, src) in enumerate(images):
+        image = f'<figure class="chapter-illustration"><img src="{html.escape(src, quote=True)}" alt="{html.escape(alt, quote=True)}"><figcaption>Opracowano na podstawie oryginalnego diagramu z prezentacji Canva, slajd 6.</figcaption></figure>'
+        text = text.replace(f'\x00IMG{i}\x00', image)
+    return text
 
 def render(markdown):
     lines, out, i = markdown.splitlines(), [], 0
@@ -71,6 +80,10 @@ def render(markdown):
         if heading:
             level, title = len(heading.group(1)), heading.group(2).replace('**', '')
             out.append(f'<h{level}>{inline(title)}</h{level}>')
+            i += 1
+            continue
+        if re.fullmatch(r'!\[[^\]]*\]\(assets/[A-Za-z0-9._/-]+\)', line):
+            out.append(inline(line))
             i += 1
             continue
         if re.match(r'^[-*]\s|^\d+\.\s', line):
