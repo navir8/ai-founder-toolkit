@@ -106,3 +106,11 @@
 .chapter-count-link b{color:var(--lime);font-size:15px}
 @media(max-width:900px){.contents-layout{grid-template-columns:1fr;gap:18px}.contents-aside{grid-row:1}.toc-sticky{position:static;max-height:none;overflow:visible}.toc-disclosure[open] .chapter-list{max-height:300px;overflow:auto}.chapter-list{grid-template-columns:repeat(2,minmax(0,1fr));max-height:none;gap:0 22px}.chapter-area{grid-row:2}.chapter-tools{top:77px}.chapter-detail{scroll-margin-top:140px}}
 @media(max-width:650px){.chapter-list{grid-template-columns:1fr}.chapter-accordion>summary{padding:13px 14px}.chapter-heading{font-size:13px}.chapter-panel{padding:19px 16px}.chapter-panel p,.chapter-panel li{font-size:13px}.chapter-tools{top:69px}.hero-bottom{align-items:flex-end}.hero-jumps{max-width:72%;gap:8px 11px}.hero-jumps a{font-size:7px}.chapter-count-link{font-size:7px}.toc-progress a{font-size:9px}}
+
+
+/* Portret Kamila: kadr szerszy u góry, pionowy na końcu. */
+.hero-avatar{width:64px;height:64px;border-radius:14px}
+.hero-avatar img{transform:none;object-position:center 22%}
+.contact-avatar{width:140px;height:184px;border-radius:5px}
+.contact-avatar img{transform:none;object-position:center 22%}
+@media(max-width:650px){.hero-avatar{width:58px;height:58px;border-radius:12px}.contact-profile{grid-template-columns:94px minmax(0,1fr)}.contact-avatar{width:94px;height:126px}}
