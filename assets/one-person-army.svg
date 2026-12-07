@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="300 150 1320 800" role="img" aria-labelledby="title desc">
+  <title id="title">Founder w centrum zespołu wspieranego przez AI</title>
+  <desc id="desc">Founder podejmuje decyzje, a AI wspiera sześć ról: badacza, stratega, copywritera, designera, developera i analityka.</desc>
+  <rect x="300" y="150" width="1320" height="800" rx="8" fill="#f5f3ee"/>
+  <g fill="none" stroke-width="3"><path d="M960 560 960 230" stroke="#c9c5bd"/><path d="m960 560 450-165" stroke="#6c4cff"/><path d="m960 560 450 165" stroke="#c9c5bd"/><path d="m960 560 0 330" stroke="#6c4cff"/><path d="m960 560-450 165" stroke="#c9c5bd"/><path d="m960 560-450-165" stroke="#6c4cff"/></g>
+  <g fill="#f5f3ee"><rect x="855" y="185" width="210" height="90" rx="45"/><rect x="1305" y="350" width="210" height="90" rx="45"/><rect x="1260" y="680" width="300" height="90" rx="45"/><rect x="855" y="845" width="210" height="90" rx="45"/><rect x="360" y="680" width="300" height="90" rx="45"/><rect x="405" y="350" width="210" height="90" rx="45"/></g>
+  <circle cx="960" cy="560" r="140" fill="#d9ff3f"/>
+  <g fill="#191b20" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="middle" dominant-baseline="middle"><text x="960" y="230">Badacz</text><text x="1410" y="395">Strateg</text><text x="1410" y="725">Copywriter</text><text x="960" y="890">Designer</text><text x="510" y="725">Developer</text><text x="510" y="395">Analityk</text></g>
+  <text x="960" y="560" fill="#191b20" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="800" text-anchor="middle" dominant-baseline="middle">FOUNDER</text>
+</svg>
