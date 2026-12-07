@@ -47,7 +47,12 @@ def inline(text):
         return f'\x00IMG{len(images)-1}\x00'
     text = re.sub(r'!\[([^\]]*)\]\((assets/[A-Za-z0-9._/-]+)\)', stash_image, text.strip())
     text = html.escape(text, quote=False)
-    text = re.sub(r'\[([^\]]+)\]\((https?://[^\s)]+)\)', r'<a href="\2" target="_blank" rel="noopener noreferrer">\1 ↗</a>', text)
+    def link(match):
+        label, url = match.groups()
+        if url.startswith('#'):
+            return f'<a href="{html.escape(url, quote=True)}">{label}</a>'
+        return f'<a href="{html.escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{label} ↗</a>'
+    text = re.sub(r'\[([^\]]+)\]\((https?://[^\s)]+|#[A-Za-z0-9_-]+)\)', link, text)
     text = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', text)
     text = re.sub(r'\*(.+?)\*', r'<em>\1</em>', text)
     tick=chr(96)

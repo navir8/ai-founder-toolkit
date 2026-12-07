@@ -19,7 +19,7 @@
   <link rel="apple-touch-icon" href="assets/favicon.svg?v=1">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=6"><script defer src="app.js?v=6"></script>
+  <link rel="stylesheet" href="styles.css?v=7"><script defer src="app.js?v=7"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Przejdź do treści</a>
@@ -37,7 +37,7 @@
         <div class="hero-byline"><span class="hero-avatar"><img src="assets/kamil-nawirski.jpg" alt="Kamil Nawirski" loading="lazy"></span><span class="hero-byline-copy"><strong>Kamil Nawirski</strong><span class="hero-byline-affiliation">Akademicki Inkubator Przedsiębiorczości PWr</span><a href="https://www.linkedin.com/in/nawirski" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></div>
       </div>
       <div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><div class="orb-core">AI</div><div class="orb-tag tag-one">POMYSŁ</div><div class="orb-tag tag-two">PROTOTYP</div><div class="orb-tag tag-three">KLIENT</div><span class="spark spark-a">✳</span><span class="spark spark-b">✳</span></div>
-    </div><div class="hero-bottom"><span>NOTATKI · LINKI · PROMPTY</span><span>21 ROZDZIAŁÓW <b>↘</b></span></div></section>
+    </div><div class="hero-bottom"><nav class="hero-jumps" aria-label="Szybkie skróty"><a href="#narzedzia">NARZĘDZIA</a><a href="#prompty">PROMPTY</a><a href="#zrodla">DANE I API</a><a href="#czytelnia">KSIĄŻKI I PODCASTY</a><a href="#kontakt">KONTAKT</a></nav><a class="chapter-count-link" href="#spis">21 ROZDZIAŁÓW <b>↘</b></a></div></section>
 
     <section class="quick-start" aria-label="Szybkie przejścia">
       <a href="https://canva.link/b0ah7ckg76iz3zw" target="_blank" rel="noopener"><span>I</span>Prezentacja Canva ↗</a><a href="#r-3"><span>II</span>Sprawdź swój pomysł</a><a href="#prompty"><span>III</span>Gotowe prompty</a><a href="#narzedzia"><span>IV</span>Narzędzia AI</a><a href="#r-6"><span>V</span>Zbuduj MVP</a><a href="#zrodla"><span>VI</span>Otwarte dane i API</a><a href="#r-12"><span>VII</span>Bezpieczeństwo i RODO</a><a href="#czytelnia"><span>VIII</span>Książki i podcasty</a><a href="#checklista"><span>IX</span>Checklista foundera</a>
@@ -51,12 +51,12 @@
       <strong class="idea-punchline">AI skraca drogę od pomysłu do produktu. Nie skraca drogi do zrozumienia klienta.</strong>
     </div></section>
 
-    <section class="section contents-section" id="spis"><div class="section-heading"><div><p class="eyebrow">MATERIAŁY DO PRACY</p><h2>21 rozdziałów</h2></div><p class="section-note">Wyszukaj w rozdziałach, promptach, narzędziach, książkach i źródłach danych. Każdy temat ma własny link.</p></div>
+    <section class="section contents-section" id="spis"><div class="section-heading"><div><p class="eyebrow">OD PROBLEMU DO PIERWSZYCH TESTÓW</p><h2>Spis treści</h2></div><p class="section-note">Wybierz rozdział, żeby rozwinąć jego treść. Materiały są ułożone tak, by można było skorzystać z nich podczas warsztatu i później.</p></div>
       <div class="contents-layout"><aside class="contents-aside" aria-label="Nawigacja po rozdziałach"><div class="toc-sticky">
-        <label class="searchbox"><span aria-hidden="true">⌕</span><input id="site-search" type="search" placeholder="Szukaj w całej bibliotece…" autocomplete="off" aria-label="Szukaj w całej bibliotece"><kbd>⌘ K</kbd></label><div id="search-status" class="search-status" aria-live="polite"></div>
-        <div class="toc-progress"><span id="progress-label">0 / 21 przeczytanych</span><div class="progress-track"><i id="progress-bar"></i></div></div>
+        <label class="searchbox"><span aria-hidden="true">⌕</span><input id="site-search" type="search" placeholder="Szukaj w rozdziałach, promptach i narzędziach…" autocomplete="off" aria-label="Szukaj w całej bibliotece"><kbd>⌘ K</kbd></label><div id="search-status" class="search-status" aria-live="polite"></div>
+        <div class="toc-progress"><span id="progress-label">0 / 21 przeczytanych</span><div class="progress-track"><i id="progress-bar"></i></div><a href="#checklista">Otwórz checklistę foundera ↗</a></div>
         <details class="toc-disclosure" id="toc-disclosure"><summary>Spis treści <span aria-hidden="true">⌄</span></summary><ol id="chapter-list" class="chapter-list"></ol></details>
-      </div></aside><div id="chapter-details" class="chapter-details"></div></div>
+      </div></aside><div class="chapter-area"><div class="chapter-tools"><span>21 ROZDZIAŁÓW</span><button id="toggle-all-chapters" type="button" aria-expanded="false">Rozwiń wszystkie</button></div><div id="chapter-details" class="chapter-details"></div></div></div>
     </section>
 
     <section class="section tools-section" id="narzedzia"><div class="section-heading"><div><p class="eyebrow">OD KRYTYKI DO PUBLIKACJI</p><h2>Narzędzia AI</h2></div><p class="section-note">Najpierw narzędzia z prezentacji, w kolejności omawianych zastosowań. Każda karta podpowiada pierwszy praktyczny krok foundera.</p></div>
@@ -81,8 +81,8 @@
     </section>
 
     <section class="section reading-section" id="czytelnia"><div class="section-heading"><div><p class="eyebrow">ROZWIJAJ WARSZTAT</p><h2>Książki i podcasty</h2></div><p class="section-note">Siedem książek z prezentacji i polecenia prowadzącego. Okładki zastępują karty typograficzne tam, gdzie nie znaleziono materiału z jasną licencją do ponownego użycia.</p></div>
-      <h3 class="subhead">Biblioteka książek</h3><div id="book-grid" class="book-grid"></div><details class="extra-reading"><summary>Dodatkowe lektury <span id="extra-book-count"></span></summary><div id="extra-book-grid" class="book-grid"></div></details>
-      <h3 class="subhead podcast-title">Podcasty polecane przez prowadzącego</h3><div id="podcast-list" class="podcast-list"></div><details class="extra-reading extra-podcasts"><summary>Podcasty spoza prezentacji <span id="extra-podcast-count"></span></summary><div id="extra-podcast-list" class="podcast-list"></div></details>
+      <h3 class="subhead" id="ksiazki">Biblioteka książek</h3><div id="book-grid" class="book-grid"></div><details class="extra-reading"><summary>Dodatkowe lektury <span id="extra-book-count"></span></summary><div id="extra-book-grid" class="book-grid"></div></details>
+      <h3 class="subhead podcast-title" id="podcasty">Podcasty polecane przez prowadzącego</h3><div id="podcast-list" class="podcast-list"></div><details class="extra-reading extra-podcasts"><summary>Podcasty dodatkowe · po angielsku <span id="extra-podcast-count"></span></summary><div id="extra-podcast-list" class="podcast-list"></div></details>
     </section>
 
     <section class="section checklist-section" id="checklista"><div class="section-heading"><div><p class="eyebrow">NASTĘPNY KROK</p><h2>Checklista foundera</h2></div><p class="section-note">Postęp zostaje zapisany w tej przeglądarce. Zacznij od rozmów, a nie od rozbudowanej aplikacji.</p></div>
