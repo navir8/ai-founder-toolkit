@@ -157,7 +157,7 @@ Nie proponuj od razu aplikacji. Najpierw pomóż mi zrozumieć problem. Oddziel 
 
 **Sprawdzimy to, gdy** [mierzalny wynik eksperymentu].
 
-Przykład FocusSpot:
+Przykład [FocusSpot](https://navir8.github.io/FocusSpot/):
 
 Wierzymy, że studenci w trakcie sesji tracą czas na szukanie wolnych miejsc do nauki, ponieważ biblioteki są przepełnione.
 
@@ -299,7 +299,7 @@ AI i vibe coding mogą przyspieszyć analizę zgłoszeń, przygotowanie zmiany w
 
 ## **7. FocusSpot – od pomysłu do działającej aplikacji**
 
-FocusSpot to demonstracyjna aplikacja przedstawiająca ogólnopolską mapę miejsc do nauki i pracy: bibliotek, kawiarni, coworków oraz przestrzeni uczelnianych.
+[FocusSpot](https://navir8.github.io/FocusSpot/) to demonstracyjna aplikacja przedstawiająca ogólnopolską mapę miejsc do nauki i pracy: bibliotek, kawiarni, coworków oraz przestrzeni uczelnianych.
 
 Jej zadaniem jest ułatwienie znalezienia miejsca odpowiadającego konkretnym potrzebom użytkownika.
 
@@ -740,7 +740,7 @@ Otrzymasz dane w formacie JSON, które Twoja aplikacja może przetworzyć i wyś
 | Źródło                                                                            | Zastosowanie                               |
 | --------------------------------------------------------------------------------- | ------------------------------------------ |
 | [OpenStreetMap](https://www.openstreetmap.org)             | Otwarte dane mapowe                        |
-| [OpenFreeMap](https://openfreemap.org)                     | Mapy wykorzystywane m.in. w FocusSpot      |
+| [OpenFreeMap](https://openfreemap.org)                     | Mapy wykorzystywane m.in. w [FocusSpot](https://navir8.github.io/FocusSpot/)      |
 | [Overpass Turbo](https://overpass-turbo.eu)                | Wyszukiwanie obiektów w OpenStreetMap      |
 | [Nominatim](https://nominatim.org)                         | Geokodowanie adresów i miejsc              |
 | [Google Maps Platform](https://developers.google.com/maps) | Mapy, miejsca, trasy i geokodowanie        |
@@ -975,7 +975,7 @@ Zanim zaczniesz budować produkt, odpowiedz na trzy pytania:
 - Kto już ma ich uwagę i zaufanie?
 - Jaką wartość możesz im dać, zanim poprosisz o zakup?
 
-W przypadku FocusSpot mogą to być samorządy studenckie, biblioteki, organizacje studenckie, grupy wydziałowe i uczelniane kanały komunikacji.
+W przypadku [FocusSpot](https://navir8.github.io/FocusSpot/) mogą to być samorządy studenckie, biblioteki, organizacje studenckie, grupy wydziałowe i uczelniane kanały komunikacji.
 
 ### **Prompt z prezentacji: pierwsi użytkownicy**
 
@@ -1012,7 +1012,7 @@ AI może pomóc Ci przygotować post, scenariusz filmu, newsletter czy grafikę.
 
 Nie musisz być influencerem. Pokazuj, co budujesz, z kim rozmawiasz, czego się uczysz i jakie problemy rozwiązujesz.
 
-Przykładowe treści dla FocusSpot:
+Przykładowe treści dla [FocusSpot](https://navir8.github.io/FocusSpot/):
 
 - Wyniki rozmów ze studentami o miejscach do nauki.
 - Lista bezpłatnych przestrzeni do pracy we Wrocławiu.
